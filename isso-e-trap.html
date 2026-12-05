@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISSO É TRAP - Brandão85 | Spotify</title>
+  <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+  <link href="css/album.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+
+<body class="pagina-album" style="--cor-album: #ffffff;">
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top bg-opacity-75 navbar-custom">
+      <div class="container">
+
+        
+        <a class="navbar-brand" href="index.html">
+          <img src="imagens/spotify.svg" width="142" alt="Spotify - página inicial">
+        </a>
+
+        <button class="navbar-toggler border-white" data-bs-toggle="collapse" data-bs-target="#navegacao">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navegacao">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#servicos">Álbuns</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-outline-light" href="login.html">Entrar</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header><!--/fim navegação -->
+
+  <main class="container conteudo-album">
+
+    <!-- Cabeçalho do álbum -->
+    <section class="cabecalho">
+      <!-- Imagem da capa -->
+      <img src="imagens/issoetrap.jpg" class="capa" alt="Capa de ISSO É TRAP">
+      <div class="dados">
+        <span class="tipo">Álbum</span>
+        <h1 class="titulo-album">ISSO É TRAP</h1>
+        <p class="creditos">
+          <!-- Foto do artista -->
+          <img src="imagens/brandao85.jpg" class="avatar" alt="">
+          <strong>Brandão85</strong>
+          <span>&bull; 2025 &bull; 22 músicas</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Controles -->
+    <section class="controles">
+      <button class="btn-play" id="btn-play" aria-label="Tocar"><i class="bi bi-play-fill"></i></button>
+      <button class="btn-icone" id="btn-aleatorio" aria-label="Modo aleatório"><i class="bi bi-shuffle"></i></button>
+      <button class="btn-icone" id="btn-salvar" aria-label="Salvar na biblioteca"><i class="bi bi-plus-circle"></i></button>
+      <a class="btn-icone" href="https://open.spotify.com/intl-pt/album/1OFfFTFjfF5NLcbJTgLXLC" target="_blank" rel="noopener" aria-label="Abrir no Spotify" title="Abrir no Spotify"><i class="bi bi-box-arrow-up-right"></i></a>
+    </section>
+
+    <!-- Lista de faixas -->
+    <section>
+      <div class="cabecalho-lista"><span class="num">#</span><span>Título</span></div>
+      <ol class="lista-faixas list-unstyled" id="faixas">
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">1</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">BOLANDO UM PLANO</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">2</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">100% MOLHO</span>
+            <span class="artista-faixa">Brandão85, Jovem Dex, Leviano, Alee</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">3</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">TRAPLIFE</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">4</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">JUICY</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">5</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">JOGO ELA NO JATINHO</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">6</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">ACIMA DAS NUVENS</span>
+            <span class="artista-faixa">Brandão85, Desiree</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">7</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">SONHOS</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">8</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">MIGOS</span>
+            <span class="artista-faixa">Brandão85, Jé</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">9</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">BÁSICO</span>
+            <span class="artista-faixa">Brandão85, Jimyy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">10</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">BASEADO IGNORANTE</span>
+            <span class="artista-faixa">Brandão85, BNYX®</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">11</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">TUDO BEM</span>
+            <span class="artista-faixa">Brandão85, BNYX®</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">12</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">NOITE PERFEITA</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">13</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">OH MY BABY</span>
+            <span class="artista-faixa">Brandão85, Che Ecru</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">14</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">MINHA MENTE</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">15</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">PRIMAVERA</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">16</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">RAGE</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">17</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">MAZE BANK</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">18</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">DE ONDE EU VENHO</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">19</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">DROPA UM DOCE</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">20</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">BABY GIRL</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">21</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">BENZ</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">22</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">UMA LUZ</span>
+            <span class="artista-faixa">Brandão85</span>
+          </span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Outros álbuns -->
+    <section class="mt-5">
+      <h2 class="secao">Outros álbuns</h2>
+      <div class="row g-4">
+        <div class="col-6 col-md-4">
+          <a href="whole-lotta-red.html" class="outro-album">
+            <img src="imagens/red.jpg" class="img-fluid" alt="Capa de Whole Lotta Red">
+            <strong>Whole Lotta Red</strong>
+            <span>Playboi Carti</span>
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="swagboy-2.html" class="outro-album">
+            <img src="imagens/swagboy2.jpg" class="img-fluid" alt="Capa de SWAGBOY 2 (feat. Neckklace)">
+            <strong>SWAGBOY 2 (feat. Neckklace)</strong>
+            <span>Phl Notunrboy</span>
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="xtranho.html" class="outro-album">
+            <img src="imagens/xtranho.png" class="img-fluid" alt="Capa de XTRANHO">
+            <strong>XTRANHO</strong>
+            <span>Matuê</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-black py-5 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <a href="index.html">
+            <img src="imagens/spotify.svg" width="142" alt="Spotify - página inicial">
+          </a>
+        </div>
+        <div class="col-md-6">
+          <div class="d-flex justify-content-md-end gap-3">
+            <a href="https://www.instagram.com/spotify/" class="text-white" target="_blank" rel="noopener" aria-label="Instagram do Spotify">
+              <i class="bi bi-instagram fs-2"></i>
+            </a>
+            <a href="https://x.com/spotify" class="text-white" target="_blank" rel="noopener" aria-label="X (Twitter) do Spotify">
+              <i class="bi bi-twitter-x fs-2"></i>
+            </a>
+            <a href="https://www.facebook.com/Spotify/" class="text-white" target="_blank" rel="noopener" aria-label="Facebook do Spotify">
+              <i class="bi bi-facebook fs-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer><!--/Fim rodapé -->
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/album.js"></script>
+</body>
+
+</html>

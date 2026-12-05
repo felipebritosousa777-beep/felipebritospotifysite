@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWAGBOY 2 (feat. Neckklace) - Phl Notunrboy | Spotify</title>
+  <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+  <link href="css/album.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body class="pagina-album" style="--cor-album: #4a3c22;">
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top bg-opacity-75 navbar-custom">
+      <div class="container">
+
+        <!-- Logo (volta para a página principal) -->
+        <a class="navbar-brand" href="index.html">
+          <img src="imagens/spotify.svg" width="142" alt="Spotify - página inicial">
+        </a>
+
+        <button class="navbar-toggler border-white" data-bs-toggle="collapse" data-bs-target="#navegacao">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navegacao">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#servicos">Álbuns</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-outline-light" href="login.html">Entrar</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header><!--/fim navegação -->
+
+  <main class="container conteudo-album">
+
+    <!-- Cabeçalho do álbum -->
+    <section class="cabecalho">
+      <!-- Imagem da capa -->
+      <img src="imagens/swagboy2.jpg" class="capa" alt="Capa de SWAGBOY 2 (feat. Neckklace)">
+      <div class="dados">
+        <span class="tipo">Álbum</span>
+        <h1 class="titulo-album">SWAGBOY 2 (feat. Neckklace)</h1>
+        <p class="creditos">
+          <!-- Foto do artista -->
+          <img src="imagens/phlnoturnboy.jpg" class="avatar" alt="">
+          <strong>Phl Notunrboy</strong>
+          <span>&bull; 2026 &bull; 19 músicas</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Controles -->
+    <section class="controles">
+      <button class="btn-play" id="btn-play" aria-label="Tocar"><i class="bi bi-play-fill"></i></button>
+      <button class="btn-icone" id="btn-aleatorio" aria-label="Modo aleatório"><i class="bi bi-shuffle"></i></button>
+      <button class="btn-icone" id="btn-salvar" aria-label="Salvar na biblioteca"><i class="bi bi-plus-circle"></i></button>
+      <a class="btn-icone" href="https://open.spotify.com/intl-pt/album/2SBWcFFuIYFOgC6tNe0d3F" target="_blank" rel="noopener" aria-label="Abrir no Spotify" title="Abrir no Spotify"><i class="bi bi-box-arrow-up-right"></i></a>
+    </section>
+
+    <!-- Lista de faixas -->
+    <section>
+      <div class="cabecalho-lista"><span class="num">#</span><span>Título</span></div>
+      <ol class="lista-faixas list-unstyled" id="faixas">
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">1</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">CINZAS</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">2</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">SOMOS LOUCOS</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">3</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">IPYRIUM</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">4</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">O QUE É SWAG</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">5</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">DELIRYUM</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">6</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">RITUAL</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">7</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">CORPUS</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">8</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">VOCÊ SENTE ISSO</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">9</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">O AMOR</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">10</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">RHIANA</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">11</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">PSICK@SWAG</span>
+            <span class="artista-faixa">Phl Notunrboy, DESSIIIK</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">12</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">BABYTHUG</span>
+            <span class="artista-faixa">Phl Notunrboy, Guap508</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">13</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">SWAGSOLDIER</span>
+            <span class="artista-faixa">Phl Notunrboy, Emitê Único</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">14</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">PENSAMENTOS</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">15</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">PECADOS DA CARNE</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">16</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">TUDO PASSARÁ</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">17</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">TEMPO</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">18</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">DORES E ILUSÕES</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+        <li class="faixa" tabindex="0">
+          <span class="num"><span class="n">19</span><i class="bi bi-play-fill"></i></span>
+          <span class="info">
+            <span class="titulo-faixa">SPOT</span>
+            <span class="artista-faixa">Phl Notunrboy</span>
+          </span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Outros álbuns -->
+    <section class="mt-5">
+      <h2 class="secao">Outros álbuns</h2>
+      <div class="row g-4">
+        <div class="col-6 col-md-4">
+          <a href="whole-lotta-red.html" class="outro-album">
+            <img src="imagens/red.jpg" class="img-fluid" alt="Capa de Whole Lotta Red">
+            <strong>Whole Lotta Red</strong>
+            <span>Playboi Carti</span>
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="isso-e-trap.html" class="outro-album">
+            <img src="imagens/issoetrap.jpg" class="img-fluid" alt="Capa de ISSO É TRAP">
+            <strong>ISSO É TRAP</strong>
+            <span>Brandão85</span>
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="xtranho.html" class="outro-album">
+            <img src="imagens/xtranho.png" class="img-fluid" alt="Capa de XTRANHO">
+            <strong>XTRANHO</strong>
+            <span>Matuê</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-black py-5 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <a href="index.html">
+            <img src="imagens/spotify.svg" width="142" alt="Spotify - página inicial">
+          </a>
+        </div>
+        <div class="col-md-6">
+          <div class="d-flex justify-content-md-end gap-3">
+            <a href="https://www.instagram.com/spotify/" class="text-white" target="_blank" rel="noopener" aria-label="Instagram do Spotify">
+              <i class="bi bi-instagram fs-2"></i>
+            </a>
+            <a href="https://x.com/spotify" class="text-white" target="_blank" rel="noopener" aria-label="X (Twitter) do Spotify">
+              <i class="bi bi-twitter-x fs-2"></i>
+            </a>
+            <a href="https://www.facebook.com/Spotify/" class="text-white" target="_blank" rel="noopener" aria-label="Facebook do Spotify">
+              <i class="bi bi-facebook fs-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer><!--/Fim rodapé -->
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/album.js"></script>
+</body>
+
+</html>
